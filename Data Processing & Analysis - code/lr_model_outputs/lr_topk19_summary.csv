@@ -1,0 +1,2 @@
+model,features,n_columns,cv_best_wf1,test_acc,test_f1_macro,test_f1_weighted,best_params
+Logistic Regression,Top-9,215,0.7118984675613411,0.6432748538011696,0.4706302438880468,0.6868517956690219,{'clf__C': 10}

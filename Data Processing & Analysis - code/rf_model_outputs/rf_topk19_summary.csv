@@ -1,0 +1,2 @@
+k,n_features_used,best_params,cv_refit_metric,cv_best_score,test_acc,test_f1_macro,test_f1_weighted
+19,215,"{'max_depth': 20, 'max_features': 'sqrt', 'min_samples_leaf': 1, 'min_samples_split': 5, 'n_estimators': 300}",f1_weighted,0.7849722661283176,0.7923976608187134,0.4465707901220421,0.7749910117833593

@@ -1,0 +1,2 @@
+Model,Features,Columns,CV_wF1,Test_Acc,Test_MacroF1,Test_wF1
+Random Forest,All,215,0.789,0.792,0.473,0.778

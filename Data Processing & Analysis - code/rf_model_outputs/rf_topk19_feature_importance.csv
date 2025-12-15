@@ -1,0 +1,216 @@
+,0
+agegroup_ord,0.05645762961181598
+persinc_median,0.050198452079591165
+homesubregion_ASGS_MELB - Outer,0.0402587677912067
+num_wfh,0.03164579033250042
+homesubregion_ASGS_MELB - Inner,0.02841524215945178
+anywfh_No,0.02083670822084862
+lic_full_licence,0.02066021103056535
+sex_Female,0.01949401012815759
+homeregion_ASGS_Shepparton SA4,0.01816110803133706
+homeregion_ASGS_Greater Melbourne,0.01809862452425565
+anywfh_Yes,0.018065941091595587
+sex_Male,0.0178342083223198
+lic_mbikelicence,0.0170226065023496
+anzsco1_Professionals,0.016052572497702474
+lic_learners_permit,0.014710630710150961
+homesubregion_ASGS_MELB - Middle,0.01360863675036881
+homesubregion_ASGS_Other,0.013495494820667399
+relationship_Self,0.013156447736005552
+relationship_Spouse,0.013090889476137978
+wfh_Mon,0.013005085507093702
+anzsic1_Health Care and Social Assistance,0.01154031997262172
+wfh_Wed,0.011472168186408284
+wfh_Fri,0.010631890971692466
+anzsic1_Education and Training,0.010207136944909151
+anzsco2_Business Human Resource and Marketing Professionals,0.010150467817253912
+anzsco1_Clerical and Administrative Workers,0.009847008289441572
+work_fulltime,0.009613641929155588
+mainact_Full-time Work,0.009495585734336544
+work_casual,0.009266672285062673
+anzsic2_Medical and Other Health Care Services,0.009250471523197206
+anzsic1_Retail Trade,0.009028245996665938
+anzsco1_Technicians and Trades Workers,0.008904925261728258
+anzsco1_Managers,0.008671417225151485
+relationship_Child,0.008555879383934144
+emptype_Paid Employee,0.008185717474886707
+mainact_Casual Work,0.008170387237568735
+anzsic1_Accommodation and Food Services,0.008135030950853297
+emptype_Self-Employed,0.007919085922635748
+wfh_Thu,0.007817028519209988
+anzsco2_Design Engineering Science and Transport Professionals,0.00773985580713668
+mainact_Part-time Work,0.007690629552265665
+anzsic1_Manufacturing,0.007487741121580112
+work_parttime,0.0073781291450673485
+anzsic1_Construction,0.007323956747883531
+anzsic2_Health Care and Social Assistance (NEC),0.007154011012365717
+relationship_Unrelated,0.0069042324746810615
+anzsco2_Health Professionals,0.006818720026875756
+anzsco2_ICT Professionals,0.006695712469508542
+anzsic2_Other Store-Based Retailing,0.006605596419362947
+anzsic1_Professional Scientific and Technical Services,0.006596972030085482
+anzsic2_Food and Beverage Services,0.006579800066937464
+anzsco1_Community and Personal Service Workers,0.0064592909133483825
+anzsic1_Financial and Insurance Services,0.00641139888967422
+anzsic2_Preschool and School Education,0.006290932080203563
+wfh_Tue,0.006127536024633254
+anzsco1_Labourers,0.005962966634735891
+anzsco1_Sales Workers,0.005570558105212773
+anzsic2_Computer System Design and Related Services,0.0055051183310702015
+anzsic1_Transport Postal and Warehousing,0.005460173222581017
+anzsco2_Specialist Managers,0.0052832386882949705
+anzsic2_Finance,0.00515047062808788
+anzsic2_Hospitals,0.005068311777625348
+anzsco2_Other Clerical and Administrative Workers,0.004976745500070895
+relationship_Other relative,0.0049492765279051856
+anzsco2_Education Professionals,0.004885588032195341
+anzsic2_Professional Scientific and Technical Services (Except Computer System Design and Related Services),0.004786315530573441
+anzsic2_Tertiary Education,0.004772327845003654
+lic_green_probationary_licence,0.004719339068973748
+anzsco1_Machinery Operators and Drivers,0.004644085675549833
+anzsic1_Public Administration and Safety,0.004460723498754322
+anzsic1_Information Media and Telecommunications,0.0042880682330561325
+anzsco2_Legal Social and Welfare Professionals,0.004152757931844052
+anzsco2_Engineering ICT and Science Technicians,0.004134903303147659
+emptype_Employer,0.004112430425277253
+anzsco2_Sales Assistants and Salespersons,0.00408153633998037
+anzsco2_Construction Trades Workers,0.003783214428884605
+anzsco2_Construction and Mining Labourers,0.0036367711499657326
+anzsic2_Telecommunications Services,0.003627292654826433
+anzsco2_CLERICAL AND ADMINISTRATIVE WORKERS(NEC),0.0035805354564441005
+anzsco2_Food Trades Workers,0.0035740366936041048
+anzsco2_Hospitality Workers,0.003572110860382951
+anzsco2_Hospitality Retail and Service Managers,0.0035065854483808338
+anzsic2_Construction Services,0.00335429598835157
+anzsco2_Inquiry Clerks and Receptionists,0.0032456544946261657
+anzsco2_Sales Representatives and Agents,0.0032049087263008856
+anzsic2_Public Administration,0.003130993396185903
+anzsic2_Social Assistance Services,0.003108565954293431
+anzsic2_Building Construction,0.0030787851108489256
+anzsco2_Office Managers and Program Administrators,0.0030735640496903074
+anzsic1_Other Services,0.0030423104961557978
+anzsic2_Property Operators and Real Estate Services,0.0030074990306037316
+mainact_Full-time TAFE/Uni,0.003003400544920328
+anzsco2_Health and Welfare Support Workers,0.0029768093285512578
+anzsic2_Food Retailing,0.002958105283319467
+anzsic2_Public Administration and Safety (NEC),0.0028792234874210564
+mainact_Secondary School,0.0028667842149347443
+anzsic2_Retail Trade (NEC),0.002795001064359952
+anzsco2_Arts and Media Professionals,0.002762669797712147
+lic_otherlicence,0.0026257691116615685
+anzsic2_Motion Picture and Sound Recording Activities,0.0024176462912586117
+anzsic1_Rental Hiring and Real Estate Services,0.0024011274365988156
+anzsic1_Arts and Recreation Services,0.0023929514423929586
+anzsco2_Numerical Clerks,0.0023593206687131055
+anzsic2_Public Order Safety and Regulatory Services,0.0023437668049078853
+anzsic2_Water Supply Sewerage and Drainage Services,0.002266944616173627
+anzsco2_Road and Rail Drivers,0.0020903440147568373
+anzsic2_Machinery and Equipment Manufacturing,0.00203776208559819
+anzsic1_Electricity Gas Water and Waste Services,0.0019734678352028336
+anzsic2_Residential Care Services,0.0018960805227541525
+anzsic2_Accommodation,0.0018602518509688122
+anzsco2_Carers and Aides,0.0017633616052623005
+anzsco2_Food Preparation Assistants,0.0017054086362499018
+anzsic2_Adult Community and Other Education,0.001645908067253484
+anzsic2_Sports and Recreation Activities,0.0016287643670179546
+emptype_Work in Family Business,0.0015999707020568116
+anzsco2_Sports and Personal Service Workers,0.0015855713361103434
+anzsic2_Rail Transport,0.0015549389086276463
+anzsic1_Administrative and Support Services,0.0014858540808208144
+anzsco2_Storepersons,0.0014830949807579908
+anzsco2_Automotive and Engineering Trades Workers,0.0014253307774219001
+anzsic2_Printing (including the Reproduction of Recorded Media),0.0014000219187402124
+anzsic2_Beverage and Tobacco Product Manufacturing,0.001382783798492809
+anzsco2_Chief Executives General Managers and Legislators,0.0013357935402114349
+num_of_work,0.0013134248338343576
+anzsic2_Personal and Other Services,0.0012991593520581427
+anzsco2_Cleaners and Laundry Workers,0.001260075824283278
+anzsco2_Other Labourers,0.0012596727540236624
+anzsco2_Protective Service Workers,0.001227485217247081
+anzsic2_Food Product Manufacturing,0.0012079564242935376
+anzsic2_Repair and Maintenance,0.0012009330773581472
+anzsic2_Financial and Insurance Services (NEC),0.0011654902273285609
+anzsic2_Construction (NEC),0.0011598562820773007
+anzsic2_Road Transport,0.0010973673701242968
+anzsic2_Transport Postal and Warehousing (NEC),0.0010617106073646796
+anzsic1_Agriculture Forestry and Fishing,0.0010599700536935124
+wfh_Sat,0.0010016711593582252
+anzsic1_Wholesale Trade,0.0009184488895380301
+anzsic2_Motor Vehicle and Motor Vehicle Parts Retailing,0.0009091802984456031
+anzsic2_Primary Metal and Metal Product Manufacturing,0.0008876330024889892
+lic_red_probationary_licence,0.0008186646469587494
+anzsic2_Postal and Courier Pick-up and Delivery Services,0.0008062448933288166
+anzsic2_Professional Scientific and Technical Services (NEC),0.0008041352545143386
+anzsco2_Sales Support Workers,0.0007978030042624354
+anzsco2_Factory Process Workers,0.0007759242842553658
+anzsco2_SALES WORKERS (NEC),0.0007534729848242228
+anzsic2_Creative and Performing Arts Activities,0.0007474191943572496
+anzsic2_Accommodation and Food Services (NEC),0.0007288591205474797
+anzsic2_Administrative Services,0.0006984791259879974
+anzsic2_Agriculture,0.0006932499169990731
+anzsco2_Other Technicians and Trades Workers,0.0006530055755141051
+anzsco2_MANAGERS (NEC),0.0006512169372187593
+relationship_Sibling,0.000597342703082534
+mainact_Part-time TAFE/Uni,0.000586535983580933
+persinc,0.0005468832323232775
+anzsic2_Basic Chemical and Chemical Product Manufacturing,0.0005332607700488192
+anzsic2_Heavy and Civil Engineering Construction,0.0005330524850704073
+anzsco2_Clerical and Office Support Workers,0.0005248300358633866
+anzsco2_Farm Forestry and Garden Workers,0.0005195903488633122
+anzsic2_Insurance and Superannuation Funds,0.0004938917112011054
+anzsco2_General Clerical Workers,0.0004781292262932222
+anzsic2_Administrative and Support Services (NEC),0.0004714505066697639
+anzsic2_Warehousing and Storage Services,0.0004675304834462804
+anzsic2_Mining (NEC),0.0004542344906543595
+anzsic2_Other Goods Wholesaling,0.00044109800450961237
+relationship_Grandchild,0.0004390120076803082
+anzsic2_Building Cleaning Pest Control and Other Support Services,0.00043792809041864065
+anzsco2_Machine and Stationary Plant Operators,0.0004252456640915702
+anzsic1_Mining,0.0004047504682282455
+anzsic2_Basic Material Wholesaling,0.00040141562825211176
+anzsic2_Electricity Gas Water and Waste Services (NEC),0.00037137345995332357
+wfh_Sun,0.00035337258581282877
+anzsco2_Electrotechnology and Telecommunications Trades Workers,0.00034462016331839523
+anzsco2_TECHNICIANS AND TRADES WORKERS (NEC),0.00029981939276804617
+anzsic2_Air and Space Transport,0.00027568269053804376
+anzsic2_Information Media and Telecommunications (NEC),0.0002717177829742258
+anzsic2_Gas Supply,0.0002417611380519613
+anzsco2_Personal Assistants and Secretaries,0.0002321366008554578
+anzsic2_Transport Support Services,0.00022136009812570356
+anzsic2_Arts and Recreation Services (NEC),0.00021433833545134954
+anzsic2_Transport Equipment Manufacturing,0.00020100800904293328
+anzsic2_Broadcasting (except Internet),0.00018421901907076288
+anzsic2_Electricity Supply,0.00018291291510112012
+anzsic2_Pulp Paper and Converted Paper Product Manufacturing,0.00016112371237301054
+anzsic2_Fabricated Metal Product Manufacturing,0.0001458845628753043
+anzsic2_Manufacturing (NEC),0.00014053918120068138
+anzsic2_Education and Training (NEC),0.00013782566639561835
+anzsco2_Skilled Animal and Horticultural Workers,0.00012669413905643507
+anzsco2_COMMUNITY AND PERSONAL SERVICE WORKERS (NEC),0.00012584246468925355
+anzsic2_Wholesale Trade (NEC),0.00012298847186012097
+anzsic2_Furniture and Other Manufacturing,0.00012226842017803207
+anzsic2_Waste Collection Treatment and Disposal Services,0.00012058126709108062
+anzsic2_Gambling Activities,0.00011327497679554325
+anzsic2_Agriculture Forestry and Fishing (NEC),0.00010954666241109584
+anzsco2_PROFESSIONAL (NEC),0.00010161194570291366
+anzsic2_Defence,8.844588972449971e-05
+anzsic2_Non-Metallic Mineral Product Manufacturing,8.150154389685071e-05
+anzsic2_Auxiliary Finance and Insurance Services,6.76512129232201e-05
+anzsic2_Rental Hiring and Real Estate Services (NEC),6.76312656922631e-05
+anzsco2_Mobile Plant Operators,5.66892669990354e-05
+anzsic2_Other Services (NEC),4.8536454457620276e-05
+anzsco2_LABOURERS (NEC),3.927582524453667e-05
+anzsic2_Textile Leather Clothing and Footwear Manufacturing,2.368162461829226e-05
+anzsic2_Agriculture Forestry and Fishing Support Services,2.1700799267554324e-05
+anzsco2_Farmers and Farm Managers,2.1626349338021844e-05
+anzsic2_Grocery Liquor and Tobacco Product Wholesaling,1.8716834146812914e-05
+anzsco2_MACHINERY OPERATORS AND DRIVERS (NEC),1.03199022899687e-05
+anzsic2_Forestry and Logging,6.373880424450284e-06
+anzsic2_Rental and Hiring Services (except Real Estate),5.792809199997475e-06
+anzsic2_Machinery and Equipment Wholesaling,5.107155860163548e-06
+anzsic2_Exploration and Other Mining Support Services,2.6856067292318294e-06
+anzsic2_Library and Other Information Services,2.285765562147979e-06
+anzsic2_Polymer Product and Rubber Product Manufacturing,8.22480555547164e-07
+anzsic2_Motor Vehicle and Motor Vehicle Parts Wholesaling,7.42913063115773e-07
+anzsic2_Wood Product Manufacturing,2.7451258878011026e-07
+relationship_Other,0.0

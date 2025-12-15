@@ -1,0 +1,2 @@
+best_params,cv_refit_metric,cv_best_score,test_acc,test_f1_macro,test_f1_weighted
+"{'ccp_alpha': 0.0, 'max_depth': 14, 'max_features': None, 'min_samples_leaf': 1, 'min_samples_split': 2}",f1_weighted,0.7198322696751298,0.6754385964912281,0.44212055192447347,0.7029239766081873

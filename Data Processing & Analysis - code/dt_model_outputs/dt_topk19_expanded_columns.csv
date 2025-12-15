@@ -1,0 +1,216 @@
+expanded_columns
+num_wfh
+anywfh_No
+anywfh_Yes
+homesubregion_ASGS_MELB - Inner
+homesubregion_ASGS_MELB - Middle
+homesubregion_ASGS_MELB - Outer
+homesubregion_ASGS_Other
+homeregion_ASGS_Greater Melbourne
+homeregion_ASGS_Shepparton SA4
+persinc_median
+wfh_Mon
+wfh_Tue
+wfh_Wed
+wfh_Thu
+wfh_Fri
+wfh_Sat
+wfh_Sun
+anzsco1_Clerical and Administrative Workers
+anzsco1_Community and Personal Service Workers
+anzsco1_Labourers
+anzsco1_Machinery Operators and Drivers
+anzsco1_Managers
+anzsco1_Professionals
+anzsco1_Sales Workers
+anzsco1_Technicians and Trades Workers
+anzsco2_Arts and Media Professionals
+anzsco2_Automotive and Engineering Trades Workers
+anzsco2_Business Human Resource and Marketing Professionals
+anzsco2_CLERICAL AND ADMINISTRATIVE WORKERS(NEC)
+anzsco2_COMMUNITY AND PERSONAL SERVICE WORKERS (NEC)
+anzsco2_Carers and Aides
+anzsco2_Chief Executives General Managers and Legislators
+anzsco2_Cleaners and Laundry Workers
+anzsco2_Clerical and Office Support Workers
+anzsco2_Construction Trades Workers
+anzsco2_Construction and Mining Labourers
+anzsco2_Design Engineering Science and Transport Professionals
+anzsco2_Education Professionals
+anzsco2_Electrotechnology and Telecommunications Trades Workers
+anzsco2_Engineering ICT and Science Technicians
+anzsco2_Factory Process Workers
+anzsco2_Farm Forestry and Garden Workers
+anzsco2_Farmers and Farm Managers
+anzsco2_Food Preparation Assistants
+anzsco2_Food Trades Workers
+anzsco2_General Clerical Workers
+anzsco2_Health Professionals
+anzsco2_Health and Welfare Support Workers
+anzsco2_Hospitality Retail and Service Managers
+anzsco2_Hospitality Workers
+anzsco2_ICT Professionals
+anzsco2_Inquiry Clerks and Receptionists
+anzsco2_LABOURERS (NEC)
+anzsco2_Legal Social and Welfare Professionals
+anzsco2_MACHINERY OPERATORS AND DRIVERS (NEC)
+anzsco2_MANAGERS (NEC)
+anzsco2_Machine and Stationary Plant Operators
+anzsco2_Mobile Plant Operators
+anzsco2_Numerical Clerks
+anzsco2_Office Managers and Program Administrators
+anzsco2_Other Clerical and Administrative Workers
+anzsco2_Other Labourers
+anzsco2_Other Technicians and Trades Workers
+anzsco2_PROFESSIONAL (NEC)
+anzsco2_Personal Assistants and Secretaries
+anzsco2_Protective Service Workers
+anzsco2_Road and Rail Drivers
+anzsco2_SALES WORKERS (NEC)
+anzsco2_Sales Assistants and Salespersons
+anzsco2_Sales Representatives and Agents
+anzsco2_Sales Support Workers
+anzsco2_Skilled Animal and Horticultural Workers
+anzsco2_Specialist Managers
+anzsco2_Sports and Personal Service Workers
+anzsco2_Storepersons
+anzsco2_TECHNICIANS AND TRADES WORKERS (NEC)
+anzsic1_Accommodation and Food Services
+anzsic1_Administrative and Support Services
+anzsic1_Agriculture Forestry and Fishing
+anzsic1_Arts and Recreation Services
+anzsic1_Construction
+anzsic1_Education and Training
+anzsic1_Electricity Gas Water and Waste Services
+anzsic1_Financial and Insurance Services
+anzsic1_Health Care and Social Assistance
+anzsic1_Information Media and Telecommunications
+anzsic1_Manufacturing
+anzsic1_Mining
+anzsic1_Other Services
+anzsic1_Professional Scientific and Technical Services
+anzsic1_Public Administration and Safety
+anzsic1_Rental Hiring and Real Estate Services
+anzsic1_Retail Trade
+anzsic1_Transport Postal and Warehousing
+anzsic1_Wholesale Trade
+lic_full_licence
+lic_green_probationary_licence
+lic_learners_permit
+lic_red_probationary_licence
+lic_mbikelicence
+lic_otherlicence
+emptype_Employer
+emptype_Paid Employee
+emptype_Self-Employed
+emptype_Work in Family Business
+anzsic2_Accommodation
+anzsic2_Accommodation and Food Services (NEC)
+anzsic2_Administrative Services
+anzsic2_Administrative and Support Services (NEC)
+anzsic2_Adult Community and Other Education
+anzsic2_Agriculture
+anzsic2_Agriculture Forestry and Fishing (NEC)
+anzsic2_Agriculture Forestry and Fishing Support Services
+anzsic2_Air and Space Transport
+anzsic2_Arts and Recreation Services (NEC)
+anzsic2_Auxiliary Finance and Insurance Services
+anzsic2_Basic Chemical and Chemical Product Manufacturing
+anzsic2_Basic Material Wholesaling
+anzsic2_Beverage and Tobacco Product Manufacturing
+anzsic2_Broadcasting (except Internet)
+anzsic2_Building Cleaning Pest Control and Other Support Services
+anzsic2_Building Construction
+anzsic2_Computer System Design and Related Services
+anzsic2_Construction (NEC)
+anzsic2_Construction Services
+anzsic2_Creative and Performing Arts Activities
+anzsic2_Defence
+anzsic2_Education and Training (NEC)
+anzsic2_Electricity Gas Water and Waste Services (NEC)
+anzsic2_Electricity Supply
+anzsic2_Exploration and Other Mining Support Services
+anzsic2_Fabricated Metal Product Manufacturing
+anzsic2_Finance
+anzsic2_Financial and Insurance Services (NEC)
+anzsic2_Food Product Manufacturing
+anzsic2_Food Retailing
+anzsic2_Food and Beverage Services
+anzsic2_Forestry and Logging
+anzsic2_Furniture and Other Manufacturing
+anzsic2_Gambling Activities
+anzsic2_Gas Supply
+anzsic2_Grocery Liquor and Tobacco Product Wholesaling
+anzsic2_Health Care and Social Assistance (NEC)
+anzsic2_Heavy and Civil Engineering Construction
+anzsic2_Hospitals
+anzsic2_Information Media and Telecommunications (NEC)
+anzsic2_Insurance and Superannuation Funds
+anzsic2_Library and Other Information Services
+anzsic2_Machinery and Equipment Manufacturing
+anzsic2_Machinery and Equipment Wholesaling
+anzsic2_Manufacturing (NEC)
+anzsic2_Medical and Other Health Care Services
+anzsic2_Mining (NEC)
+anzsic2_Motion Picture and Sound Recording Activities
+anzsic2_Motor Vehicle and Motor Vehicle Parts Retailing
+anzsic2_Motor Vehicle and Motor Vehicle Parts Wholesaling
+anzsic2_Non-Metallic Mineral Product Manufacturing
+anzsic2_Other Goods Wholesaling
+anzsic2_Other Services (NEC)
+anzsic2_Other Store-Based Retailing
+anzsic2_Personal and Other Services
+anzsic2_Polymer Product and Rubber Product Manufacturing
+anzsic2_Postal and Courier Pick-up and Delivery Services
+anzsic2_Preschool and School Education
+anzsic2_Primary Metal and Metal Product Manufacturing
+anzsic2_Printing (including the Reproduction of Recorded Media)
+anzsic2_Professional Scientific and Technical Services (Except Computer System Design and Related Services)
+anzsic2_Professional Scientific and Technical Services (NEC)
+anzsic2_Property Operators and Real Estate Services
+anzsic2_Public Administration
+anzsic2_Public Administration and Safety (NEC)
+anzsic2_Public Order Safety and Regulatory Services
+anzsic2_Pulp Paper and Converted Paper Product Manufacturing
+anzsic2_Rail Transport
+anzsic2_Rental Hiring and Real Estate Services (NEC)
+anzsic2_Rental and Hiring Services (except Real Estate)
+anzsic2_Repair and Maintenance
+anzsic2_Residential Care Services
+anzsic2_Retail Trade (NEC)
+anzsic2_Road Transport
+anzsic2_Social Assistance Services
+anzsic2_Sports and Recreation Activities
+anzsic2_Telecommunications Services
+anzsic2_Tertiary Education
+anzsic2_Textile Leather Clothing and Footwear Manufacturing
+anzsic2_Transport Equipment Manufacturing
+anzsic2_Transport Postal and Warehousing (NEC)
+anzsic2_Transport Support Services
+anzsic2_Warehousing and Storage Services
+anzsic2_Waste Collection Treatment and Disposal Services
+anzsic2_Water Supply Sewerage and Drainage Services
+anzsic2_Wholesale Trade (NEC)
+anzsic2_Wood Product Manufacturing
+persinc
+agegroup_ord
+sex_Female
+sex_Male
+num_of_work
+relationship_Child
+relationship_Grandchild
+relationship_Other
+relationship_Other relative
+relationship_Self
+relationship_Sibling
+relationship_Spouse
+relationship_Unrelated
+mainact_Casual Work
+mainact_Full-time TAFE/Uni
+mainact_Full-time Work
+mainact_Part-time TAFE/Uni
+mainact_Part-time Work
+mainact_Secondary School
+work_fulltime
+work_parttime
+work_casual
